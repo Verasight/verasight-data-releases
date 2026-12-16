@@ -14,6 +14,7 @@ Each report repository contains public survey files: question wording, toplines,
 
 | Report | Repository | Title | Questions | Report URL |
 |---|---|---|---|---|
+| `2026-273` | [`verasight-report-2026-273`](https://github.com/Verasight/verasight-report-2026-273) | Verasight APHA Omnibus Survey #2026-273 | 110 | <https://reports.verasight.io/r/apha-2026> |
 | `2026-257` | [`verasight-report-2026-257`](https://github.com/Verasight/verasight-report-2026-257) | Verasight Free Time Survey with Derek Thompson | 84 | <https://reports.verasight.io/r/thompson-leisure-regret> |
 | `2026-153` | [`verasight-report-2026-153`](https://github.com/Verasight/verasight-report-2026-153) | APSA Omnibus Survey #2026-153 | 159 | <https://reports.verasight.io/r/2026-153-apsa-omnibus-report> |
 | `2026-243` | [`verasight-report-2026-243`](https://github.com/Verasight/verasight-report-2026-243) | September Verasight National Survey: Current Events and Prediction Markets | 48 | <https://reports.verasight.io/r/2026-243-current-events-report><br><https://reports.verasight.io/r/2026-243-prediction-markets-report> |
